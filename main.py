@@ -19,3 +19,6 @@ inventory.delete_product(102)
 
 print("\nFinal Inventory:")
 inventory.view_products()
+
+print("\nLow Stock Alert:")
+inventory.low_stock_alert()

@@ -45,4 +45,11 @@ def delete_product(product_id):
         inventory.remove(product)
         print("Product deleted successfully!")
     else:
-        print("Product not found!")
+        print("Product not found!") 
+        
+def low_stock_alert():
+    print("\nLow Stock Products:")
+
+    for product in inventory:
+        if product["quantity"] < 5:
+            print(product)
